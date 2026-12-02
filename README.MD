@@ -1,6 +1,6 @@
 # Rare-Disease Protein Impact Explorer 🧬
 
-> 🥉 **3rd Place, AI Hackathon at the India AI Impact Summit 2026**, built in a four-person team.
+> 🥉 **3rd Place, AI Hackathon: The Intelligent Innovation Challenge** (9–10 February 2026), a pre-summit event of the India AI Impact Summit 2026 held by SCOPE at VIT Vellore. Built in a four-person team.
 > This is my fork of the team repository, [Moinuddin-Hasan/Rare-Disease-Protein-Impact-Explorer](https://github.com/Moinuddin-Hasan/Rare-Disease-Protein-Impact-Explorer).
 
 Pick a rare disease or type a gene, and the app shows where the dangerous mutations sit on the protein's 3D structure, and which of them cluster together in space.
